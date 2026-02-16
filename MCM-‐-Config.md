@@ -1,4 +1,4 @@
-<img width="2626" height="1584" alt="image" src="https://github.com/user-attachments/assets/a37dd247-c3cc-47c4-be8d-1efd79ad1ae3" />
+<img width="2626" height="800" alt="image" src="https://github.com/user-attachments/assets/a37dd247-c3cc-47c4-be8d-1efd79ad1ae3" />
 # SubClans – Configuration Menu
 
 The **SubClans Configuration Menu** allows players to customize how and when cadet branches are created during a campaign.  
